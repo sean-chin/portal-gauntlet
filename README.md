@@ -3,8 +3,8 @@
 A practice range for computer-use agents (AI that drives a web page by clicking and typing) doing hospital admin work, with a fake health record system, a fake insurer portal that misbehaves, and a scorecard for every run.
 
 **What it's for:** people building or testing agents that do eligibility checks, prior authorizations and claim follow-ups. It shows where an agent breaks on a realistic, messy portal, one obstacle at a time, and gives a replay link for every failure.
-**Live:** not recorded in this repo.
-**Status:** Built. Static site with a Vercel config (`vercel.json`); no deploy URL is recorded.
+**Live:** https://portal-gauntlet.vercel.app (production on Vercel, checked 29 Nov 2026)
+**Status:** Built. Static site with a Vercel config (`vercel.json`); deployed on Vercel.
 
 ## What you can do with it
 - Run one of three tasks (eligibility check, prior authorization, claim follow-up) at three portal levels: calm, typical or hostile.
